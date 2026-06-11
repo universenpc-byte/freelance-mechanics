@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro - MecPro</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="/" class="logo">MecPro</a>
+      <div class="nav-links">
+        <a href="/">Inicio</a>
+        <a href="/register.html">Ser Mecánico</a>
+        <a href="/admin/" class="btn-outline">Admin</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="section form-section">
+      <div class="form-card">
+        <div class="form-header">
+          <h2>Regístrate como Mecánico Freelancer</h2>
+          <p>Ofrece tus servicios y consigue nuevos clientes en Paraguay</p>
+        </div>
+        <form id="registerForm">
+          <div class="form-group">
+            <label for="name">Nombre completo</label>
+            <input type="text" id="name" required placeholder="Ej: Juan Pérez">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" required placeholder="tucorreo@ejemplo.com">
+            </div>
+            <div class="form-group">
+              <label for="phone">Teléfono</label>
+              <input type="tel" id="phone" required placeholder="+595 981 234 567">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="whatsapp">WhatsApp <small>(con código de país)</small></label>
+              <input type="tel" id="whatsapp" placeholder="+595981234567">
+            </div>
+            <div class="form-group">
+              <label for="city">Ciudad</label>
+              <select id="city">
+                <option value="">Selecciona tu ciudad</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="specialty">Especialidad</label>
+            <select id="specialty" required>
+              <option value="">Selecciona tu especialidad</option>
+              <option value="Mecánica General">Mecánica General</option>
+              <option value="Motores Diesel">Motores Diesel</option>
+              <option value="Transmisiones">Transmisiones</option>
+              <option value="Frenos y Suspensión">Frenos y Suspensión</option>
+              <option value="Electricidad Automotriz">Electricidad Automotriz</option>
+              <option value="Aire Acondicionado">Aire Acondicionado</option>
+              <option value="Diagnóstico Computarizado">Diagnóstico Computarizado</option>
+              <option value="Motocicletas">Motocicletas</option>
+              <option value="Vidrios y Polarizados">Vidrios y Polarizados</option>
+              <option value="Hojalatería y Pintura">Hojalatería y Pintura</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="bio">Sobre ti (breve descripción)</label>
+            <textarea id="bio" rows="3" placeholder="Cuéntanos sobre tu experiencia, certificaciones..."></textarea>
+          </div>
+          <div class="form-group">
+            <label for="photo_url">URL de tu foto de perfil</label>
+            <input type="url" id="photo_url" placeholder="https://ejemplo.com/mi-foto.jpg">
+          </div>
+          <div class="form-group">
+            <label for="password">Contraseña</label>
+            <input type="password" id="password" required placeholder="Mínimo 6 caracteres" minlength="6">
+          </div>
+          <div class="form-group">
+            <label for="confirmPassword">Confirmar contraseña</label>
+            <input type="password" id="confirmPassword" required placeholder="Repite la contraseña">
+          </div>
+          <button type="submit" class="btn-primary btn-full">Crear mi perfil</button>
+        </form>
+        <div id="registerMessage" class="message"></div>
+        <div class="form-footer">
+          <p>¿Ya tienes cuenta? <a href="/">Volver al inicio</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 MecPro - Plataforma de Mecánicos Freelancer en Paraguay</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

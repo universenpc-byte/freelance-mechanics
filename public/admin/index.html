@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - MecPro</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="admin-body">
+  <div id="loginScreen" class="login-screen">
+    <div class="login-card">
+      <h2>Admin MecPro</h2>
+      <p>Inicia sesión para administrar la plataforma</p>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="username">Usuario</label>
+          <input type="text" id="username" placeholder="admin" value="admin">
+        </div>
+        <div class="form-group">
+          <label for="password">Contraseña</label>
+          <input type="password" id="password" placeholder="admin123" value="admin123">
+        </div>
+        <button type="submit" class="btn-primary btn-full">Entrar</button>
+      </form>
+      <div id="loginError" class="message error"></div>
+      <a href="/" class="back-link">Volver al inicio</a>
+    </div>
+  </div>
+
+  <div id="dashboardScreen" class="dashboard-screen hidden">
+    <nav class="navbar admin-nav">
+      <div class="container nav-container">
+        <span class="logo">MecPro <small>Admin</small></span>
+        <div class="nav-links">
+          <span class="nav-user" id="adminUser"></span>
+          <button onclick="logout()" class="btn-outline">Salir</button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container">
+      <div class="stats-grid" id="statsGrid">
+        <div class="stat-card">
+          <div class="stat-icon">👥</div>
+          <div class="stat-info">
+            <span class="stat-number" id="statTotal">0</span>
+            <span class="stat-label">Total Mecánicos</span>
+          </div>
+        </div>
+        <div class="stat-card pending">
+          <div class="stat-icon">⏳</div>
+          <div class="stat-info">
+            <span class="stat-number" id="statPending">0</span>
+            <span class="stat-label">Pendientes</span>
+          </div>
+        </div>
+        <div class="stat-card approved">
+          <div class="stat-icon">✅</div>
+          <div class="stat-info">
+            <span class="stat-number" id="statApproved">0</span>
+            <span class="stat-label">Aprobados</span>
+          </div>
+        </div>
+        <div class="stat-card services-count">
+          <div class="stat-icon">🔧</div>
+          <div class="stat-info">
+            <span class="stat-number" id="statServices">0</span>
+            <span class="stat-label">Servicios</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">⭐</div>
+          <div class="stat-info">
+            <span class="stat-number" id="statRatings">0</span>
+            <span class="stat-label">Calificaciones</span>
+          </div>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="section-header">
+          <h2>Gestión de Mecánicos</h2>
+          <div class="tab-bar">
+            <button class="tab active" onclick="filterTable('all')">Todos</button>
+            <button class="tab" onclick="filterTable('pending')">Pendientes</button>
+            <button class="tab" onclick="filterTable('approved')">Aprobados</button>
+          </div>
+        </div>
+        <div class="table-responsive">
+          <table class="admin-table" id="mechanicsTable">
+            <thead>
+              <tr>
+                <th>Nombre</th>
+                <th>Email / WhatsApp</th>
+                <th>Ciudad</th>
+                <th>Especialidad</th>
+                <th>⭐</th>
+                <th>Estado</th>
+                <th>Fecha</th>
+                <th>Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="mechanicsBody">
+              <tr><td colspan="8" class="loading">Cargando...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

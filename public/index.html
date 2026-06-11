@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MecPro - Mecánicos Freelancer en Paraguay</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="/" class="logo">MecPro</a>
+      <div class="nav-links">
+        <a href="/">Inicio</a>
+        <a href="/register.html">Ser Mecánico</a>
+        <a href="/admin/" class="btn-outline">Admin</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <h1>Encuentra el mejor mecánico <span class="highlight">cerca de ti</span></h1>
+      <p>Conectamos propietarios de vehículos con mecánicos freelancer profesionales en todo Paraguay.</p>
+      <div class="hero-search">
+        <select id="cityFilter" class="search-input city-select">
+          <option value="todas">Todas las ciudades</option>
+        </select>
+        <input type="text" id="searchInput" placeholder="Busca por especialidad, nombre..." class="search-input">
+        <button onclick="filterMechanics()" class="btn-primary">Buscar</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="section-header">
+        <h2>Mecánicos Disponibles</h2>
+        <p>Profesionales verificados listos para ayudarte</p>
+      </div>
+      <div id="mechanicsGrid" class="mechanics-grid">
+        <div class="loading">Cargando mecánicos...</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 MecPro - Plataforma de Mecánicos Freelancer en Paraguay</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
